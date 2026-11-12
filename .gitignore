@@ -10,7 +10,7 @@ out/
 **/.cache/
 **/deps/
 **/deps_temp_*/
-## Visual Studio / Rider
+## IDE files
 .vs/
 .idea/
 *.user
@@ -45,8 +45,6 @@ Serilog*.txt
 appsettings.Development.json
 appsettings.*.json
 !appsettings.json
-.env
-.env.*
 *.env
 secrets.json
 
@@ -57,5 +55,5 @@ desktop.ini
 
 ## Docker
 docker-compose.override.yml
-k_test_
-h origin main --force-with-lease
+
+config.bat
